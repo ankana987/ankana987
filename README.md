@@ -4,7 +4,7 @@
 <h1 align="center"> Ankana here! 🪻 </h1>
 <br>
 <div align="center">
-<img width="1000" height="300" alt="nav" src="https://github.com/user-attachments/assets/fcb6f8cf-e9fb-405a-a970-16bb39aa4fc5" />
+<vid width="1000" height="300" alt="nav" src="https://github.com/user-attachments/assets/fcb6f8cf-e9fb-405a-a970-16bb39aa4fc5" />
 
 </div>
 # 💫 About Me: <br>
