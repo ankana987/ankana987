@@ -3,7 +3,7 @@
 <h1 align="center"> Ankana here! 🪻 </h1>
 <br>
 <div align="center">
-<img width="1000" height="300" alt="nav" src="https://github.com/user-attachments/assets/cb4bab0e-61cf-4134-8a87-43d4f654cc17" />
+<img width="700" height="300" alt="nav" src="https://github.com/user-attachments/assets/cb4bab0e-61cf-4134-8a87-43d4f654cc17" />
 
 </div>
 # 💫 About Me: <br>
