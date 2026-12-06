@@ -1,10 +1,9 @@
 
 
-
 <h1 align="center"> Ankana here! 🪻 </h1>
 <br>
 <div align="center">
-<img width="1000" height="300" alt="nav" src="https://github.com/user-attachments/assets/305e9487-3721-4bab-b7ce-4280c4a3bb9a" />
+<img width="1000" height="300" alt="nav" src="https://github.com/user-attachments/assets/cb4bab0e-61cf-4134-8a87-43d4f654cc17" />
 
 </div>
 # 💫 About Me: <br>
